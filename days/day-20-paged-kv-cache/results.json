@@ -1,0 +1,42 @@
+{
+ "kv_bytes_per_token": 12288,
+ "requests": 1000,
+ "tokens_used": 891379,
+ "rows": {
+  "contiguous max_model_len": {
+   "reserved_tokens": 4096000,
+   "logical_per_physical": 0.218,
+   "concurrent_requests_in_budget": 21
+  },
+  "contiguous prompt+max_tokens": {
+   "reserved_tokens": 1243604,
+   "logical_per_physical": 0.717,
+   "concurrent_requests_in_budget": 70
+  },
+  "paged block 8": {
+   "reserved_tokens": 894792,
+   "logical_per_physical": 0.996,
+   "concurrent_requests_in_budget": 97
+  },
+  "paged block 16": {
+   "reserved_tokens": 898576,
+   "logical_per_physical": 0.992,
+   "concurrent_requests_in_budget": 97
+  },
+  "paged block 32": {
+   "reserved_tokens": 906496,
+   "logical_per_physical": 0.983,
+   "concurrent_requests_in_budget": 96
+  },
+  "paged block 128": {
+   "reserved_tokens": 952960,
+   "logical_per_physical": 0.935,
+   "concurrent_requests_in_budget": 91
+  },
+  "paged block 16 + shared system prompt": {
+   "reserved_tokens": 387088,
+   "logical_per_physical": 2.303,
+   "concurrent_requests_in_budget": 225
+  }
+ }
+}
