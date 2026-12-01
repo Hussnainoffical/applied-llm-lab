@@ -1,0 +1,86 @@
+[
+ {
+  "skew": 0.0,
+  "capacity_factor": 1.0,
+  "capacity": 1024,
+  "drop_rate": 0.0061,
+  "aux_loss": 1.0
+ },
+ {
+  "skew": 0.0,
+  "capacity_factor": 1.25,
+  "capacity": 1280,
+  "drop_rate": 0.0,
+  "aux_loss": 1.0
+ },
+ {
+  "skew": 0.0,
+  "capacity_factor": 1.5,
+  "capacity": 1536,
+  "drop_rate": 0.0,
+  "aux_loss": 1.0
+ },
+ {
+  "skew": 0.0,
+  "capacity_factor": 2.0,
+  "capacity": 2048,
+  "drop_rate": 0.0,
+  "aux_loss": 1.0
+ },
+ {
+  "skew": 0.5,
+  "capacity_factor": 1.0,
+  "capacity": 1024,
+  "drop_rate": 0.182,
+  "aux_loss": 1.188
+ },
+ {
+  "skew": 0.5,
+  "capacity_factor": 1.25,
+  "capacity": 1280,
+  "drop_rate": 0.1052,
+  "aux_loss": 1.188
+ },
+ {
+  "skew": 0.5,
+  "capacity_factor": 1.5,
+  "capacity": 1536,
+  "drop_rate": 0.058,
+  "aux_loss": 1.188
+ },
+ {
+  "skew": 0.5,
+  "capacity_factor": 2.0,
+  "capacity": 2048,
+  "drop_rate": 0.0,
+  "aux_loss": 1.188
+ },
+ {
+  "skew": 1.0,
+  "capacity_factor": 1.0,
+  "capacity": 1024,
+  "drop_rate": 0.3442,
+  "aux_loss": 1.84
+ },
+ {
+  "skew": 1.0,
+  "capacity_factor": 1.25,
+  "capacity": 1280,
+  "drop_rate": 0.264,
+  "aux_loss": 1.84
+ },
+ {
+  "skew": 1.0,
+  "capacity_factor": 1.5,
+  "capacity": 1536,
+  "drop_rate": 0.2015,
+  "aux_loss": 1.84
+ },
+ {
+  "skew": 1.0,
+  "capacity_factor": 2.0,
+  "capacity": 2048,
+  "drop_rate": 0.1088,
+  "aux_loss": 1.84
+ }
+]
